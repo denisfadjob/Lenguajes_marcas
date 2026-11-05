@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Weather API</title>
+</head>
+
+<body>
+    <h1>Weather API</h1>
+
+    <nav>
+        <a href="#introduccion">Introducción</a>
+        <a href="#autenticacion">Autenticación</a>
+        <a href="#endpoints">Endpoints de usuarios</a>
+        <a href="#ciudades">Endpoints de ciudades</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+
+
+    <section id="introduccion">
+
+        <h2>Introducción</h2>
+        <p>Weather API es un servicio que permite consultar información meteorológica actual y pronosticada mediante
+            solicitudes a través de internet. Una aplicación puede utilizar sus datos para mostrar la temperatura, la
+            sensación térmica, la humedad, la velocidad del viento y las condiciones del cielo en una ubicación
+            determinada. La información puede integrarse en páginas web, aplicaciones móviles y otros proyectos, por
+            ejemplo, para ayudar a planificar actividades o mostrar el tiempo de una ciudad. Antes de utilizar el
+            servicio, conviene revisar la documentación oficial para conocer sus funciones, formatos de respuesta y
+            límites de uso.</p>
+        <a href="https://weatherapi.com">CONSULTAR documentación oficial</a>
+    </section>
+
+    <section id="autenticacion">
+        <h2>Autenticación</h2>
+        <p>Para realizar solicitudes a Weather API, normalmente es necesario identificarse con una clave de API asociada
+            a una cuenta. Esta clave permite al servicio reconocer la aplicación y aplicar las condiciones y límites
+            correspondientes al plan contratado. Debe tratarse como información privada: no es recomendable publicarla
+            en repositorios, compartirla en páginas accesibles al público ni incluirla directamente en el código que se
+            entrega al navegador. Es preferible guardar las credenciales en variables de entorno o gestionarlas desde un
+            servidor. Si una clave se expone por error, hay que consultar las opciones de la cuenta para revocarla o
+            sustituirla.</p>
+        <a href="https://weatherapi.com">Política de seguridad</a>
+    </section>
+
+    <section id="endpoints">
+        <h2>Endpoints de usuarios</h2>
+        <p>Los endpoints de usuarios son las direcciones que una API ofrece para realizar operaciones relacionadas con
+            las cuentas. Según las funciones disponibles, pueden permitir registrar o consultar información de un
+            usuario, actualizar sus datos o gestionar preferencias. 
+            
+            
+            Cada endpoint define qué tipo de solicitud acepta,
+            qué parámetros necesita y qué respuesta devuelve. Al diseñar una aplicación, es importante enviar únicamente
+            los datos necesarios y seguir las indicaciones de autenticación y privacidad de la documentación. La
+            disponibilidad de estos endpoints y las operaciones permitidas dependen del servicio concreto y de los
+            permisos de la cuenta.</p>
+    </section>
+
+    <section id="ciudades">
+        <h2>Endpoints de ciudades</h2>
+        <p>Los endpoints de ciudades permiten solicitar información meteorológica indicando una ubicación. La ciudad
+            puede identificarse mediante su nombre, sus coordenadas geográficas o el código de ubicación que admita el
+            servicio. 
+            
+            
+            La respuesta puede incluir las condiciones actuales y, si está disponible, un pronóstico para las
+            próximas horas o días. Es conveniente comprobar cómo se representan las unidades, la zona horaria y los
+            nombres de las ubicaciones, y contemplar situaciones en las que la búsqueda no encuentre resultados. Así, la
+            aplicación puede presentar datos claros y comunicar correctamente los errores o las ubicaciones ambiguas.
+        </p>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Si necesitas ayuda con el uso de Weather API, consulta primero la documentación oficial y los recursos de
+            soporte que ofrece el servicio. Para solicitar asistencia, describe el problema con claridad, indica qué
+            endpoint estás utilizando y proporciona los detalles necesarios para reproducirlo, como el tipo de solicitud
+            y el mensaje de error recibido. No incluyas contraseñas, claves de API ni otros datos privados en mensajes o
+            capturas de pantalla. 
+            
+            
+            
+            
+            
+            Para preguntas sobre una cuenta, facturación o límites de uso, utiliza los canales de
+            contacto oficiales disponibles en el sitio web de Weather API.</p>
+    </section>
+
+</body>
+
+</html>

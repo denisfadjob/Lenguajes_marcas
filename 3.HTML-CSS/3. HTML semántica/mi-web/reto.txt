@@ -1,0 +1,12 @@
+RETO:
+
+¿Qué diferencia hay entre estos dos casos?
+
+<img src="img/ciudad.jpg" alt="Valencia">
+
+y
+
+<img src="img/ciudad.jpg">
+
+
+diferencia: alt permite a dar el texto descriptivo al imagen. Es mejor añadirla por que los motores de búsqueda leen el texto alt para entender de qué trata la imagen, ya que no "ven" la foto como un humano.

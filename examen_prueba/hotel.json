@@ -1,0 +1,299 @@
+{
+    "hotel": {
+        "datos_generales": {
+            "nombre": "Hotel Costa Valencia",
+            "estrellas": 4,
+            "activo": true,
+            "check_in": "14:00",
+            "check_out": "12:00"
+        },
+        "direccion": {
+            "calle": "Avenida del Puerto",
+            "numero": "120",
+            "ciudad": "Valencia",
+            "codigo_postal": "46023",
+            "coordinados": {
+                "latitud": 39.4699,
+                "longitud": -0.3763
+            }
+        },
+        "contacto": {
+            "telefono": [
+                "961112233",
+                "961112244"
+            ],
+            "email": "reservas@costavalencia.example",
+            "web": null
+        },
+        "servicios": [
+            "wifi",
+            "desayuno",
+            "parking",
+            "spa"
+        ],
+        "habitaciones": [
+            {
+                "id": "H101",
+                "numero": 101,
+                "nombre": "Habitación Doble",
+                "precioNoche": 89.90,
+                "capacidad": 2,
+                "disponible": true,
+                "ubicacion": {
+                    "planta": "1",
+                    "vista": "Mar"
+                },
+                "valoraciones": [
+                    4,
+                    5,
+                    5
+                ],
+                "equipamiento": [
+                    "TV",
+                    "Aire acondicionado",
+                    "Minibar"
+                ]
+            },
+            {
+                "id": "H205",
+                "numero": 205,
+                "nombre": "Suite Mar",
+                "precioNoche": 189.00,
+                "capacidad": 4,
+                "disponible": true,
+                "ubicacion": {
+                    "planta": "2",
+                    "vista": "Mar"
+                },
+                "valoraciones": [
+                    5,
+                    5
+                ],
+                "equipamiento": [
+                    "TV",
+                    "Aire acondicionado",
+                    "Jacuzzi",
+                    "Terraza"
+                ]
+            },
+            {
+                "id": "H310",
+                "numero": 310,
+                "nombre": "Individual económica",
+                "precioNoche": 59.50,
+                "capacidad": 1,
+                "disponible": false,
+                "ubicacion": {
+                    "planta": "3",
+                    "vista": "ciudad"
+                },
+                "valoraciones": [],
+                "equipamiento": []
+            }
+        ],
+        "clientes": [
+            {
+                "cliente": {
+                    "id": "C001",
+                    "nombre": "Laura Giménez ",
+                    "nacimiento": "1988-04-12",
+                    "documento": {
+                        "tipo": "DNI",
+                        "numero": "12345678Z"
+                    },
+                    "fidelidad": {
+                        "nivel": "Oro",
+                        "puntos": 1250
+                    },
+                    "preferencias": [
+                        "planta alta",
+                        "almohada extra"
+                    ]
+                }
+            },
+            {
+                "cliente": {
+                    "id": "C002",
+                    "nombre": "Marc Soler",
+                    "nacimiento": "1995-09-30 ",
+                    "documento": {
+                        "tipo": "Pasaporte",
+                        "numero": "XK918273"
+                    },
+                    "fidelidad": {
+                        "nivel": null,
+                        "puntos": null
+                    },
+                    "preferencias": []
+                }
+            },
+            {
+                "cliente": {
+                    "id": "C003",
+                    "nombre": "Anna Petrova ",
+                    "nacimiento": "1979-01-22",
+                    "documento": {
+                        "tipo": "NIE",
+                        "numero": "Y1234567X"
+                    },
+                    "fidelidad": {
+                        "nivel": "Plata",
+                        "puntos": 430
+                    },
+                    "preferencias": [
+                        "sin gluten"
+                    ]
+                }
+            }
+        ],
+        "reservas": [
+            {
+                "id": "R001",
+                "clienteId": "C001",
+                "habitacionId": "H101",
+                "fechas": {
+                    "entrada": "2026-12-10",
+                    "salida": "2026-12-13"
+                },
+                "estado": "confirmada",
+                "pagado": true,
+                "extras": [
+                    {
+                        "servicio": "desayuno",
+                        "precioUnidad": 12.50,
+                        "cantidad": 3
+                    },
+                    {
+                        "servicio": "Parking",
+                        "precioUnidad": 15.00,
+                        "cantidad": 3
+                    }
+                ],
+                "pago Y notas": {
+                    "pagos": [
+                        {
+                            "pago": {
+                                "metodo": "tarjeta",
+                                "total": 387.49,
+                                "desglose": {
+                                    "habitacion": 269.70,
+                                    "extras": 82.50,
+                                    "impuestos": 35.22
+                                }
+                            }
+                        }
+                    ],
+                    "notas": [
+                        "Llegada tardía"
+                    ]
+                }
+            },
+            {
+                "id": "R002",
+                "clienteId": "C002",
+                "habitacionId": "H205",
+                "fechas": {
+                    "entrada": "2026-12-20",
+                    "salida": "2026-12-22"
+                },
+                "estado": "Pendiente",
+                "pagado": false,
+                "extras": [
+                    {
+                        "servicio": null,
+                        "precioUnidad": null,
+                        "cantidad": null
+                    }
+                ],
+                "pago Y notas": {
+                    "pagos": [
+                        {
+                            "pago": {
+                                "metodo": null,
+                                "total": null,
+                                "desglose": {
+                                    "habitacion": null,
+                                    "extras": null,
+                                    "impuestos": null
+                                }
+                            }
+                        }
+                    ],
+                    "notas": []
+                }
+            },
+            {
+                "id": "R003",
+                "clienteId": "C003",
+                "habitacionId": "H101",
+                "fechas": {
+                    "entrada": "2027-01-05",
+                    "salida": "2027-01-08"
+                },
+                "estado": "confirmada",
+                "pagado": true,
+                "extras": [
+                    {
+                        "servicio": "spa",
+                        "precioUnidad": 40.00,
+                        "cantidad": 1
+                    }
+                ],
+                "pago Y notas": {
+                    "pagos": [
+                        {
+                            "pago": {
+                                "metodo": "Transferencia",
+                                "total": 340.67,
+                                "desglose": {
+                                    "habitacion": 269.70,
+                                    "extras": 40.00,
+                                    "impuestos": 30.97
+                                }
+                            }
+                        }
+                    ],
+                    "notas": [
+                        "Sin gluten en el desayuno "
+                    ]
+                }
+            },
+            {
+                "id": "R004",
+                "clienteId": "C001",
+                "habitacionId": "H205",
+                "fechas": {
+                    "entrada": "2027-02-14",
+                    "salida": "2027-02-16"
+                },
+                "estado": "Cancelada",
+                "pagado": false,
+                "extras": [
+                    {
+                        "servicio": null,
+                        "precioUnidad": null,
+                        "cantidad": null
+                    }
+                ],
+                "pago Y notas": {
+                    "pagos": [
+                        {
+                            "pago": {
+                                "metodo": null,
+                                "total": null,
+                                "desglose": {
+                                    "habitacion": null,
+                                    "extras": null,
+                                    "impuestos": null
+                                }
+                            }
+                        }
+                    ],
+                    "notas": [
+                        "Cancela por la cliente"
+                    ]
+                }
+            }
+        ]
+    }
+}
